@@ -1,9 +1,9 @@
 <?php
 
-namespace Constup\AwsSecretsBundle\Tests\Provider;
+namespace Tests\AwsSecretsBundle\Provider;
 
-use Constup\AwsSecretsBundle\Provider\AwsSecretsCachedEnvVarProvider;
-use Constup\AwsSecretsBundle\Provider\AwsSecretsEnvVarProviderInterface;
+use AwsSecretsBundle\Provider\AwsSecretsCachedEnvVarProvider;
+use AwsSecretsBundle\Provider\AwsSecretsEnvVarProviderInterface;
 use PHPUnit\Framework\TestCase;
 use Prophecy\PhpUnit\ProphecyTrait;
 use Psr\Cache\CacheItemInterface;

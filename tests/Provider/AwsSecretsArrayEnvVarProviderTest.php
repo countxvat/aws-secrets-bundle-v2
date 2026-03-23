@@ -2,10 +2,10 @@
 
 declare(strict_types = 1);
 
-namespace Constup\AwsSecretsBundle\Tests\Provider;
+namespace Tests\AwsSecretsBundle\Provider;
 
-use Constup\AwsSecretsBundle\Provider\AwsSecretsArrayEnvVarProvider;
-use Constup\AwsSecretsBundle\Provider\AwsSecretsEnvVarProviderInterface;
+use AwsSecretsBundle\Provider\AwsSecretsArrayEnvVarProvider;
+use AwsSecretsBundle\Provider\AwsSecretsEnvVarProviderInterface;
 use PHPUnit\Framework\TestCase;
 use Prophecy\PhpUnit\ProphecyTrait;
 

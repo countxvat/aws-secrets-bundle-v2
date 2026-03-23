@@ -1,9 +1,9 @@
 <?php
 
-namespace Constup\AwsSecretsBundle\Tests\DependencyInjection;
+namespace Tests\AwsSecretsBundle\DependencyInjection;
 
 use Aws\SecretsManager\SecretsManagerClient;
-use Constup\AwsSecretsBundle\DependencyInjection\SecretsManagerClientFactory;
+use AwsSecretsBundle\DependencyInjection\SecretsManagerClientFactory;
 use PHPUnit\Framework\TestCase;
 
 class SecretsManagerClientFactoryTest extends TestCase
